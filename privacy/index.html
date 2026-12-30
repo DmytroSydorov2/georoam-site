@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — GeoRoam</title>
+<meta name="description" content="What data GeoRoam uses, what leaves your iPhone, and your choices.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../"><img src="../assets/img/logo.svg" width="36" height="36" alt=""><span>GEOROAM</span></a>
+<nav class="nav" aria-label="Main"><a href="../#features">Features</a><a href="../#pricing">Pricing</a><a href="../privacy/" aria-current="page">Privacy</a><a href="../#faq">FAQ</a><a href="../support/">Support</a></nav>
+</div></header>
+<main>
+<article class="wrap doc"><h1>Privacy Policy</h1><p class="small">Last updated 30 December 2026</p>
+<p>GeoRoam ("the app") is developed by the GeoRoam team ("we"). This policy explains what data the app uses, what leaves your iPhone, and the choices you have.</p>
+<h2>1. The short version</h2>
+<ul><li>Your journeys, routes, expenses, receipts, photos and settings are stored <strong>on your iPhone</strong> (and in your own iCloud backup, if you use one). We don't have a copy.</li><li>There are <strong>no accounts, no ads, no tracking, and no analytics SDKs</strong>.</li><li>A few features need a server. They use an <strong>anonymous identifier</strong> created by the app, not your name, email or Apple ID.</li><li>Receipt and parking-sign photos, and the text of receipts (items, shop, country), are sent for AI recognition <strong>only after you allow it</strong>, and you can turn this off at any time.</li><li>You can <strong>delete everything we hold</strong> from the app: Settings → Data Management → Delete My Data from the Server.</li></ul>
+<h2>2. Data that stays on your iPhone</h2>
+<p>Location history and recorded routes, journeys and their statistics, vehicles, expenses, receipts and their photos, parking sessions, folders, reports you create, and app settings. This data is not sent to us. If you delete the app, it is deleted with it (unless it is in your own backup).</p>
+<p><strong>Apple Health.</strong> If you allow it, the app <em>reads</em> steps, active energy, heart rate and blood oxygen from Apple Health to show them in the app. It never writes to Health. Health data is not sent to us or anyone else and is never used for advertising or sold.</p>
+<p><strong>Your car's plate number.</strong> The plate number you save for a vehicle stays on your iPhone. It is not shown on the Lock Screen, in the Dynamic Island or in CarPlay, and the app does not send it to our server. If a plate is printed on a ticket or receipt you scan with AI recognition, it is part of that photo (see section 3), and we don't keep it.</p>
+<h2>3. Data that leaves your iPhone</h2>
+<div class="table-wrap"><table><thead><tr><th>What</th><th>When</th><th>Sent to</th><th>Why</th><th>Kept</th></tr></thead><tbody><tr><td>Anonymous app identifier</td><td>First use of a server feature</td><td>Our server (Supabase, Zurich, Switzerland)</td><td>To count your scans and apply your subscription</td><td>Until you delete your data</td></tr><tr><td>Receipt or parking-sign photo, and the text the iPhone read from it</td><td>Only when you scan with AI recognition <strong>and</strong> have allowed it</td><td>Anthropic (Claude API), through our server</td><td>To read the amount, items, place and parking rules</td><td>We don't keep the photo. Under Anthropic's terms as of 27 December 2026, API inputs and outputs are deleted within 30 days, except when needed to check Usage Policy violations or as required by law, and are not used to train models (<a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-personal-data">retention</a>, <a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">training</a>).</td></tr><tr><td>The text of a receipt's items, the shop's name and the country — also for receipts imported from the tax service or shared as text, without a photo</td><td>After a receipt with items is saved, and for receipts saved earlier — in the background; in both cases only when you have allowed AI recognition</td><td>Anthropic (Claude API), through our server</td><td>To show clean item names and categories</td><td>We don't keep the text — only the record of the request (next row). Anthropic: as in the row above.</td></tr><tr><td>Report totals for AI conclusions: amounts, top places and shops, and the largest purchase (its shop and amount) — no items, coordinates or car number</td><td>Only when you ask for AI conclusions in a report <strong>and</strong> have allowed AI recognition</td><td>Anthropic (Claude API), through our server</td><td>To write the report's short conclusions</td><td>We don't keep them — only the record of the request (next row). Anthropic: as in the photo row above.</td></tr><tr><td>Record of an AI request: type, number of images, token count, cost, result code, time</td><td>Each AI request</td><td>Our server</td><td>Scan balance, billing limits, fault diagnosis</td><td>Until you delete your data</td></tr><tr><td>Approximate place search (coordinates and category)</td><td>When the app looks up nearby places</td><td>Geoapify, through our server</td><td>Names of nearby businesses</td><td>Search results are cached for 24 hours, not linked to you; the request counter is kept 2 days</td></tr><tr><td>The business's address printed on a receipt (street, house, city — the shop's or venue's address, <strong>not your location</strong>), the shop's name as printed (to find that shop near the address) and the centre of that city</td><td>When a scanned receipt has an address or a shop name (looked up first with Geoapify, then Apple Maps)</td><td>Geoapify, through our server</td><td>To put the receipt on the map at the right building</td><td>Search results are cached for 24 hours on our server, not linked to you, and kept on your iPhone; the request counter is kept 2 days</td></tr><tr><td>Subscription status from Apple (product, expiry, transaction ID)</td><td>When you buy or restore, and when Apple notifies of renewals or refunds</td><td>Our server</td><td>To give you the features you paid for</td><td>Until you delete your data</td></tr><tr><td>Live Activity push token and what the parking card shows at each moment (times, amounts, the stay's name — never the car's plate number)</td><td>When you start a parking timer with updates</td><td>Our server and Apple Push Notification service</td><td>To update the parking Live Activity on time while the app is closed</td><td>2 days</td></tr><tr><td>App version and build number</td><td>With each request to our server</td><td>Our server</td><td>To keep the server compatible with your version and to tell you when an update is needed</td><td>Counted per day per version, not linked to you</td></tr><tr><td>Currency rates and fuel-price lookups</td><td>When you use currency conversion or fuel prices</td><td>frankfurter.dev, OpenVan.camp</td><td>Public reference data</td><td>No personal data sent</td></tr><tr><td>Ukrainian fiscal receipt link</td><td>Only when you open a receipt's tax-service QR link</td><td>cabinet.tax.gov.ua / check.checkbox.ua</td><td>To show the official receipt</td><td>Under those services' policies</td></tr></tbody></table></div>
+<p>Apple services the app uses (Maps, Wallet, StoreKit, iCloud, push notifications) are covered by Apple's privacy policy.</p>
+<p>We do <strong>not</strong> sell data, share it for advertising, or combine it with data from other companies. We do not track you across apps or websites.</p>
+<h2>4. AI receipt recognition — your choice</h2>
+<p>Before the first photo or receipt text is sent, the app asks for your permission and explains what is sent and to whom. If you choose "Not Now", nothing is sent and you can fill in receipts yourself. You can change your choice at any time: Settings → Expenses → Receipt Recognition with AI. Our server also refuses AI requests from an app that has not recorded your permission.</p>
+<h2>5. Deleting your data</h2>
+<p>Settings → Data Management → <strong>Delete My Data from the Server</strong> removes everything listed in section 3 that is linked to your anonymous identifier: scan history, scan balance (including unused free scans), subscription records on our server, parking reminders and the place-search log. The anonymous identifier itself is deleted too. Data on your iPhone is not touched. <strong>App Store subscriptions are not cancelled</strong> by this — manage them in Settings → [your name] → Subscriptions.</p>
+<h2>6. Children</h2>
+<p>GeoRoam is not directed at children under 13 and we don't knowingly collect their data.</p>
+<h2>7. Where data is processed</h2>
+<p>Our server runs on Supabase in Zurich, Switzerland (a country with an EU adequacy decision). Anthropic and Geoapify may process requests outside your country. We rely on these providers' standard contractual safeguards.</p>
+<h2>8. Your rights</h2>
+<p>Depending on where you live (for example, under the GDPR), you may have the right to access, correct, delete or export your data, and to complain to a data-protection authority. Because the server data is anonymous, use the in-app deletion above or contact us from the app so we can find your records.</p>
+<h2>9. Changes</h2>
+<p>If this policy changes, we will update the date above and, for material changes, tell you in the app.</p></article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<span>© 2026 [DEVELOPER NAME]</span>
+<nav aria-label="Legal"><a href="../support/">Support</a><a href="../privacy/">Privacy Policy</a><a href="../terms/">Terms of Use</a></nav>
+<span class="tm">Apple, Apple Pay, CarPlay, iPhone and Dynamic Island are trademarks of Apple Inc.</span>
+</div></footer>
+</body>
+</html>
